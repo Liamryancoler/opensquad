@@ -313,3 +313,11 @@ Community contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to l
 ## License
 
 MIT — use it however you want.
+
+
+## 🚧 Pre-release Notice
+This is a 0.x unstable release.
+Public APIs can break without prior notice.
+Do not run this on production critical workloads.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
