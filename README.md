@@ -321,3 +321,29 @@ Public APIs can break without prior notice.
 Do not run this on production critical workloads.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## IDE Setup
+
+### IntelliJ IDEA (Recommended)
+Install these plugins:
+- ✅ **Lombok** (required)
+- ✅ **Spring Boot** (bundled in Ultimate)
+- ✅ **Database Tools & SQL**
+- ✅ **Docker**
+- ✅ **GitToolBox** (optional, but nice)
+
+Run configuration → VM options:
+```
+-Dspring.profiles.active=dev
+-Xms512m -Xmx2048m
+```
+
+### VS Code
+Extensions:
+- ✅ Language Support for Java by Red Hat
+- ✅ Spring Boot Extension Pack
+- ✅ Lombok Annotations Support
+- ✅ Docker
+
+Debug launch configs included in `.vscode/`.
